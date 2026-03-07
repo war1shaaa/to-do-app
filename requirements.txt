@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 Flask
 Flask-SQLAlchemy
+=======
+Flask
+Flask-SQLAlchemy
+>>>>>>> b1ed6bb5d2d8d2712af594c4b24fd84ee1073b8c
 gunicorn
