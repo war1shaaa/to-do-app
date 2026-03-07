@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import os
 from flask import Flask,render_template,url_for,request,redirect
 from flask_sqlalchemy import SQLAlchemy
@@ -67,7 +67,7 @@ if __name__ == "__main__":
     with app.app_context():
         db.create_all()
     app.run()
-=======
+
 from flask import Flask,render_template,url_for,request,redirect
 from flask_sqlalchemy import SQLAlchemy
 from datetime import datetime
@@ -133,4 +133,4 @@ if __name__ == "__main__":
     with app.app_context():
         db.create_all()
     app.run(debug=True)
->>>>>>> b1ed6bb5d2d8d2712af594c4b24fd84ee1073b8c
+
